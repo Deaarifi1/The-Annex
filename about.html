@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Annex</title>
+    <meta name="description" content="The Annex is a coworking company. Its spaces feature a startup vibe and atmosphere, usually active, energized, and more youthful than some of the other companies."/>
+    <meta name="author" content="Dea Arifi" />
+    <meta name="keywords" content="CSS, HTML, Js, jQuary, Bootstrap, Skeleton, Heading, Forms, Meta tags, External Css, iFrames, SVG, Hyperlinks, Anchors " />
+    <link rel="stylesheet" href="./css/about.css" />
+  </head>
+  <body>
+      <ul>
+        <svg height="75" width="500">
+            <defs>
+                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" style="stop-color:rgb(49, 151, 26);stop-opacity:1" />
+                  <stop offset="100%" style="stop-color:rgb(27, 41, 56);stop-opacity:1" />
+                </linearGradient>
+              </defs>
+              <ellipse cx="100" cy="40" rx="80" ry="30" fill="url(#grad1)" />
+              <text fill="#ffffff" font-size="25" font-family="Verdana" x="30" y="49">The Annex </text>
+            </svg>
+        <li><a class="active" href="index.html" >Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <h1>MEMBERSHIP</h1>
+    <p style="text-align:center">Become a member!</p>
+    <div class="flex-row-container">
+      <div class="flex-row-item"><img src="./svg/icon1.svg" width="50" height="50"><p>One Awesome Desk</p></div>
+      <div class="flex-row-item"><img src="./svg/icon2.svg" width="50" height="50"><p>x5 Free One Hour<br>Meeting Rooms</p></div>
+      <div class="flex-row-item"><img src="./svg/icon3.svg" width="50" height="50"><p>Access to an Awesome Community of<br>Innovative Individuals</p></div>
+      <div class="flex-row-item"><img src="./svg/icon4.svg" width="50" height="50"><p>2GB Internet Speed</p></div>
+      <div class="flex-row-item"><img src="./svg/icon5.svg" width="50" height="50"><p>Unlimited Calls Abroad</p></div>
+      <div class="flex-row-item"><img src="./svg/icon6.svg" width="50" height="50"><p>Happy Hour Every Friday from 18.00<br>with Free Alcohol!</p></div>
+    </div>
+    <article>
+      <h2>The Annex</h2>
+      <h5 id="demo1"></h5>
+      <script>
+        localStorage.setItem("key", "Locations: 55");
+        document.getElementById("demo1").innerHTML = localStorage.getItem("key");
+      </script>
+      <h5 id="demo2"></h5>
+      <script>
+        localStorage.setItem("key","Sqft% of Flexible Office Market: 0.9% *");
+        document.getElementById("demo2").innerHTML = localStorage.getItem("key");
+      </script>
+      <h5 id="demo3"></h5>
+      <script>
+        localStorage.setItem("key","Flexible Office Space Share in London: 27% **");
+        document.getElementById("demo3").innerHTML = localStorage.getItem("key");
+      </script>
+      <p>If you’ve only heard of one name on this list, it’s likely to be <mark>The Annex</mark>. Founded in 2010, the coworking company is one of the largest and most high-profile in the world, with founder Adam Neumann arguably being the most famous man in coworking. Biography ‘Billion Dollar Loser’ details his astonishing story, if you fancy a read.</p>
+      <p>The Annex is well suited to large enterprises, and companies such as IBM and Microsoft have chosen it as their preferred flexible office space provider. There are fewer UK locations than some of the smaller brands on this list and the spaces tend to be big, bold, and centred in urban areas.</p>
+      <p>By creating a hip brand (prosecco on tap, anyone?) and operating under a rapid-expansion business plan, The Annex has successfully managed to position itself at the forefront of the coworking trend. There are currently over 600,000 members worldwide, who benefit from an advanced membership system where occupiers can choose between a private office or desk, monthly hot desk access, or pay on a day-by-day basis.</p>
+    </article>
+    <section>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d25230.617524936213!2d-122.38730099999998!3d37.77065!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1652737025440!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+  </body>
+</html>
